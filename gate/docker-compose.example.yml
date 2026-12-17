@@ -1,0 +1,26 @@
+services:
+  slskd-gate:
+    image: node:22-alpine
+    container_name: slskd-gate
+    restart: unless-stopped
+    user: "1000:1000"
+    working_dir: /app
+    command: ["node", "/app/gate.mjs"]
+    environment:
+      DOWNLOADS_DIR: /downloads
+      PORT: "8288"
+      # GATE_SECRET: choose-a-long-random-string
+      # RETENTION_HOURS: "72"
+    ports:
+      - "8288:8288"
+    volumes:
+      - ./gate.mjs:/app/gate.mjs:ro
+      - /staging/slskd:/downloads
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8288/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

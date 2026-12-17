@@ -1,0 +1,12 @@
+{
+  "name": "bookorbit-plugin-slskd",
+  "version": "1.0.0",
+  "description": "Soulseek (slskd) indexer plugin for BookOrbit, with a small file gate for in-progress transfers",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=20" }
+}

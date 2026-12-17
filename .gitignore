@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+*.key
+shelfmark_api_key
