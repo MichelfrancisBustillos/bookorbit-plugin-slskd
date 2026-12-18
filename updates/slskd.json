@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "type": "slskd",
+  "version": "1.0.1",
+  "sourceUrl": "https://raw.githubusercontent.com/MichelfrancisBustillos/bookorbit-plugin-slskd/main/plugin/index.mjs",
+  "sha256": "4245df9892e2da1fa168c5600f1ccb9a1c83fba6f82a0da4d8ba44c3af2364ab",
+  "signature": "h2DKTWC7uCBS1wRghQGWRpQiqXT1C245qIU7csqBEw8StTV3pXlmfQPo03cS5UPVNUsy4ooJmTKRgnBB5JQ/BQ=="
+}

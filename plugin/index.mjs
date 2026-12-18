@@ -16,7 +16,7 @@
  * One file, no dependencies, no BookOrbit imports.
  */
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const USER_AGENT = `BookOrbit-slskd-Plugin/${VERSION}`;
 
 /**
@@ -44,6 +44,10 @@ export default {
   apiVersion: 1,
   version: VERSION,
   type: 'slskd',
+  update: {
+    manifestUrl: 'https://raw.githubusercontent.com/MichelfrancisBustillos/bookorbit-plugin-slskd/main/updates/slskd.json',
+    ed25519PublicKey: '48Fjp3ByQ9vbcdiwPW4PCTgWIGBGa22QXU8GVaTzS6o',
+  },
   label: 'Soulseek (slskd)',
   requiresCredential: true,
   credentialKind: 'apiKey', // The slskd API key.
